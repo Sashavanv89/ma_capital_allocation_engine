@@ -1,0 +1,54 @@
+{
+  "base_case": {
+    "entry_ev": 4438.9,
+    "entry_ev_ebitda": 9.932647124636384,
+    "all_in_invested_capital": 4588.9,
+    "exit_ev_ebitda": 9.932647124636384,
+    "wacc": 0.085,
+    "incremental_ufcf_by_year": [
+      241.2905989716711,
+      344.9622123842651,
+      422.3933148587761,
+      462.13296906133405,
+      475.6813209043602
+    ],
+    "terminal_value": 7518.2064279757315,
+    "deal_npv": 1906.9744988641369,
+    "deal_irr": 0.1714610472364874,
+    "breakeven_entry_multiple": 14.19976392674902,
+    "y1_eps_accretion_pct": -0.2830758633926087,
+    "y3_eps_accretion_pct": 0.4142822321727968,
+    "y3_deal_roic": 0.09824343839788673,
+    "y3_roic_spread": 0.01324343839788672,
+    "peak_net_leverage": 4.751483588443984,
+    "yearly_net_leverage": [
+      4.751483588443984,
+      3.9294242368494294,
+      3.2594168654955356,
+      2.7326256794453205,
+      2.198066595120929
+    ],
+    "min_interest_coverage": 3.2324698516736534,
+    "any_covenant_breach": false
+  },
+  "monte_carlo": {
+    "n_paths": 1000,
+    "seed": 20200622,
+    "mean_npv": 1657.8088779430693,
+    "median_npv": 1468.9938396930074,
+    "p10_npv": -177.22390136962815,
+    "p90_npv": 3722.519712797951,
+    "prob_npv_positive": 0.874,
+    "mean_irr": 0.15474213998249273,
+    "median_irr": 0.15352094722579196,
+    "p10_irr": 0.07554259874634525,
+    "prob_irr_above_wacc": 0.874,
+    "mean_y1_eps_accretion_pct": -0.5571256695453292,
+    "prob_y1_eps_accretive": 0.054,
+    "mean_y3_roic": 0.0898656862299787,
+    "prob_y3_roic_above_wacc": 0.577,
+    "mean_peak_leverage": 5.159320591275055,
+    "p95_peak_leverage": 7.128536592471481,
+    "prob_covenant_breach": 0.501
+  }
+}

@@ -1,0 +1,28 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.13, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\alexa\Desktop\ma_capital_allocation_engine\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\alexa\Desktop\ma_capital_allocation_engine
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 18 items
+
+tests/test_consolidation.py::test_pro_forma_and_standalone_tie_out_every_year PASSED [  5%]
+tests/test_consolidation.py::test_ppa_dtl_unwind_is_cash_neutral_and_exact PASSED [ 11%]
+tests/test_consolidation.py::test_base_case_delevers_and_passes_covenants PASSED [ 16%]
+tests/test_consolidation.py::test_severe_downside_draws_revolver_and_triggers_covenants_with_zero_plug PASSED [ 22%]
+tests/test_consolidation.py::test_synergies_and_rates_move_leverage_in_expected_directions PASSED [ 27%]
+tests/test_edgar_loader.py::test_wesco_and_anixter_fy2019_10k_normalization_ties_out PASSED [ 33%]
+tests/test_excel_export.py::test_excel_export_creates_all_tabs_and_live_formulas PASSED [ 38%]
+tests/test_monte_carlo.py::test_monte_carlo_reproducible_and_sensible PASSED [ 44%]
+tests/test_ppa.py::test_standalone_balance_sheets_tie_out PASSED         [ 50%]
+tests/test_ppa.py::test_opening_pro_forma_cash_and_debt_deal PASSED      [ 55%]
+tests/test_ppa.py::test_opening_pro_forma_mixed_stock_deal PASSED        [ 61%]
+tests/test_ppa.py::test_funding_mismatch_raises PASSED                   [ 66%]
+tests/test_valuation.py::test_base_case_valuation_metrics_are_internally_consistent PASSED [ 72%]
+tests/test_valuation.py::test_cash_eps_exceeds_gaap_eps_due_to_ppa_amortization PASSED [ 77%]
+tests/test_valuation.py::test_higher_purchase_price_reduces_npv_and_roic PASSED [ 83%]
+tests/test_visuals.py::test_visual_suite_and_ic_artifacts_generate_cleanly PASSED [ 88%]
+tests/test_wesco_case.py::test_wesco_anixter_day0_and_5yr_tie_out_with_preferred_stock PASSED [ 94%]
+tests/test_wesco_case.py::test_wesco_ic_suite_generates_six_tab_workbook_and_five_charts PASSED [100%]
+
+============================= 18 passed in 4.53s ==============================
